@@ -151,7 +151,7 @@ export class Arbitrage {
           continue
         }
         transaction.gasLimit = estimateGas.mul(2)
-      } catch (e) {
+      } catch {
         console.warn(`Estimate gas failure for ${JSON.stringify(bestCrossedMarket)}`)
         continue
       }
